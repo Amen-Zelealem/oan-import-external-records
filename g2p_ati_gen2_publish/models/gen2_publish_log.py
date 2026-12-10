@@ -59,6 +59,11 @@ class Gen2PublishLog(models.Model):
         return self._param("send_on", "publish")
 
     @api.model
+    def _payload_format(self):
+        """"farmer_registry" (field names of farmer-registry) or "ati_gen2" (ATI Gen2 registry)."""
+        return self._param("payload_format", "farmer_registry")
+
+    @api.model
     def _ingest_url(self):
         base = (self._param("partner_api_url") or "").rstrip("/")
         return f"{base}{INGEST_PATH}" if base else ""

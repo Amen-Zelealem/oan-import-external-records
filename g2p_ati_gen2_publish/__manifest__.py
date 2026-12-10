@@ -1,6 +1,6 @@
 {
     "name": "ATI Gen2 Publish",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.1.0",
     "summary": "Send farmer drafts to the OpenG2P Registry (Gen2) Partner API",
     "category": "G2P",
     "description": """

@@ -30,6 +30,10 @@
                                     <field name="gen2_partner_api_url" />
                                 </div>
                                 <div class="row">
+                                    <label for="gen2_payload_format" class="col-lg-3 o_light_label" />
+                                    <field name="gen2_payload_format" />
+                                </div>
+                                <div class="row">
                                     <label for="gen2_data_model" class="col-lg-3 o_light_label" />
                                     <field name="gen2_data_model" />
                                 </div>

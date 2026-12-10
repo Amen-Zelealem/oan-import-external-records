@@ -4,6 +4,7 @@ PARAM_PREFIX = "g2p_ati_gen2_publish."
 DEFAULTS = {
     "enabled": "False",
     "send_on": "publish",
+    "payload_format": "farmer_registry",
     "data_model": "DCI",
     "sender_id": "ati-odoo",
     "receiver_id": "ati-registry",

@@ -50,6 +50,17 @@ docker compose down -v     # also delete the database and filestore
   *Send farmers to the Registry*, set the Partner API URL (for example
   `http://partner-api:8000`) and choose whether to send on publish or on submit.
   Deliveries are listed under Configurations → Registry Deliveries.
+- **Payload format** (same Settings page):
+  - **Farmer Registry** (default): the farmer's data goes in a `farmer_registry`
+    block, grouped by farmer-registry register (`farmer`, `farmer_phones`,
+    `household`, `membership_details`, `farm_inputs`, `lands`, `crops`,
+    `livestock`) under farmer-registry field names. Name, gender, birth date,
+    Fayda IDs and farm places are also in the standard DCI parts.
+    Fields farmer-registry does not have yet, and must add to keep them:
+    `foundational_id_expiry_date`, `import_sources`, `enrichment_status`,
+    `enrichment_remark` (farmer) and `date_collected` (phones).
+  - **ATI Gen2 registry**: the `additional_attributes` payload read by the
+    `ati-extension` inbound template.
 
 ## Without Docker
 

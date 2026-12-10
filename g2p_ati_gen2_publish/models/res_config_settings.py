@@ -13,6 +13,14 @@ class ResConfigSettings(models.TransientModel):
         default="publish",
         config_parameter="g2p_ati_gen2_publish.send_on",
     )
+    gen2_payload_format = fields.Selection(
+        [("farmer_registry", "Farmer Registry"), ("ati_gen2", "ATI Gen2 registry")],
+        string="Payload format",
+        default="farmer_registry",
+        config_parameter="g2p_ati_gen2_publish.payload_format",
+        help="Farmer Registry: fields named after farmer-registry. "
+        "ATI Gen2 registry: the additional_attributes payload read by ati-extension.",
+    )
     gen2_partner_api_url = fields.Char(
         string="Partner API URL",
         config_parameter="g2p_ati_gen2_publish.partner_api_url",
